@@ -18,6 +18,7 @@
 
 | 软件版本  | 发布日期  | 下载地址  |
 |  :----  | :----  | :----  |
+| 微信 8.0.81 for Android  | (2026-12-11) | [https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005130_arm64.apk](https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005130_arm64.apk) |
 | 微信 8.0.80 for Android  | (2026-10-28) | [https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005032_arm64.apk](https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005032_arm64.apk) |
 | 微信 8.0.80 for Android  | (2026-10-28) | [https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005030_arm64.apk](https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005030_arm64.apk) |
 | 微信 8.0.79 for Android  | (2026-09-30) | [https://dldir1v6.qq.com/weixin/android/weixin8079android3200_0x28004f30_arm64_1.apk](https://dldir1v6.qq.com/weixin/android/weixin8079android3200_0x28004f30_arm64_1.apk) |
@@ -200,6 +201,7 @@
 
 以下页面按单一版本号整理，包含对应的官方 APK 下载链接，便于查找特定版本。
 
+- [微信 8.0.81 Android 历史版本下载](versions/8.0.81/)（2026-12-11）
 - [微信 8.0.80 Android 历史版本下载](versions/8.0.80/)（2026-10-28）
 - [微信 8.0.79 Android 历史版本下载](versions/8.0.79/)（2026-09-30）
 - [微信 8.0.78 Android 历史版本下载](versions/8.0.78/)（2026-09-09）
