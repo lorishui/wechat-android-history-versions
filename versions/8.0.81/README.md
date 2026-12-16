@@ -6,14 +6,15 @@
 
 ## 微信 8.0.81 下载地址
 
-1. [下载微信 8.0.81 Android APK（官方链接，包标识：3240_0x28005130_arm64）](https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005130_arm64.apk)
+1. [下载微信 8.0.81 Android APK（官方链接，包标识：3240_0x28005131_arm64_1）](https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005131_arm64_1.apk)
+2. [下载微信 8.0.81 Android APK（官方链接，包标识：3240_0x28005130_arm64）](https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005130_arm64.apk)
 
 ## 版本信息
 
 - 软件：微信 Android
 - 版本号：8.0.81
 - 发布日期：2026-12-11
-- 官方安装包数量：1
+- 官方安装包数量：2
 
 ## 使用说明
 

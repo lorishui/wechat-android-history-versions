@@ -6,7 +6,7 @@ This directory organizes official WeChat Android APK download records by version
 
 136 versions are available.
 
-- [WeChat 8.0.81 for Android: Historical Download](8.0.81/README.en.md) (2026-12-11; 1 official APK file)
+- [WeChat 8.0.81 for Android: Historical Download](8.0.81/README.en.md) (2026-12-11; 2 official APK files)
 - [WeChat 8.0.80 for Android: Historical Download](8.0.80/README.en.md) (2026-10-28; 2 official APK files)
 - [WeChat 8.0.79 for Android: Historical Download](8.0.79/README.en.md) (2026-09-30; 2 official APK files)
 - [WeChat 8.0.78 for Android: Historical Download](8.0.78/README.en.md) (2026-09-09; 2 official APK files)
